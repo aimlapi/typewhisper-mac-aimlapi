@@ -90,6 +90,16 @@ let package = Package(
             ]
         ),
         .target(
+            name: "AIMLAPIPlugin",
+            dependencies: ["TypeWhisperPluginSDK"],
+            path: "Plugins/AIMLAPIPlugin",
+            exclude: ["Tests"],
+            resources: [
+                .process("Localizable.xcstrings"),
+                .process("manifest.json"),
+            ]
+        ),
+        .target(
             name: "VercelAIGatewayPlugin",
             dependencies: ["TypeWhisperPluginSDK"],
             path: "Plugins/VercelAIGatewayPlugin",
@@ -601,6 +611,15 @@ let package = Package(
                 "OpenRouterPlugin",
             ],
             path: "Plugins/OpenRouterPlugin/Tests"
+        ),
+        .testTarget(
+            name: "AIMLAPIPluginTests",
+            dependencies: [
+                "TypeWhisperPluginSDK",
+                "TypeWhisperPluginSDKTesting",
+                "AIMLAPIPlugin",
+            ],
+            path: "Plugins/AIMLAPIPlugin/Tests"
         ),
         .testTarget(
             name: "VercelAIGatewayPluginTests",

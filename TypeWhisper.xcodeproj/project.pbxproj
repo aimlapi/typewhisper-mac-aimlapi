@@ -676,9 +676,13 @@
 		4D4554410000000000000004 /* TypeWhisperPluginSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 4D4554410000000000000034 /* TypeWhisperPluginSDK */; };
 		4D4554410000000000000005 /* meta.svg in Resources */ = {isa = PBXBuildFile; fileRef = 4D4554410000000000000014 /* meta.svg */; };
 		564552434500000000000001 /* VercelAIGatewayPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 564552434500000000000010 /* VercelAIGatewayPlugin.swift */; };
+		41494D4C4150000000000001 /* AIMLAPIPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41494D4C4150000000000010 /* AIMLAPIPlugin.swift */; };
 		564552434500000000000002 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 564552434500000000000011 /* manifest.json */; };
+		41494D4C4150000000000002 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 41494D4C4150000000000011 /* manifest.json */; };
 		564552434500000000000003 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 564552434500000000000012 /* Localizable.xcstrings */; };
+		41494D4C4150000000000003 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 41494D4C4150000000000012 /* Localizable.xcstrings */; };
 		564552434500000000000004 /* TypeWhisperPluginSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 564552434500000000000034 /* TypeWhisperPluginSDK */; };
+		41494D4C4150000000000004 /* TypeWhisperPluginSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 41494D4C4150000000000034 /* TypeWhisperPluginSDK */; };
 		564552434500000000000005 /* vercel.svg in Resources */ = {isa = PBXBuildFile; fileRef = 564552434500000000000014 /* vercel.svg */; };
 		4D4149000000000000000001 /* MicrosoftAIPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D4149000000000000000010 /* MicrosoftAIPlugin.swift */; };
 		4D4149000000000000000002 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 4D4149000000000000000011 /* manifest.json */; };
@@ -1514,9 +1518,13 @@
 		4D4554410000000000000013 /* MetaPlugin.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MetaPlugin.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		4D4554410000000000000014 /* meta.svg */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = meta.svg; sourceTree = "<group>"; };
 		564552434500000000000010 /* VercelAIGatewayPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VercelAIGatewayPlugin.swift; sourceTree = "<group>"; };
+		41494D4C4150000000000010 /* AIMLAPIPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIMLAPIPlugin.swift; sourceTree = "<group>"; };
 		564552434500000000000011 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = manifest.json; sourceTree = "<group>"; };
+		41494D4C4150000000000011 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = manifest.json; sourceTree = "<group>"; };
 		564552434500000000000012 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		41494D4C4150000000000012 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		564552434500000000000013 /* VercelAIGatewayPlugin.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VercelAIGatewayPlugin.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		41494D4C4150000000000013 /* AIMLAPIPlugin.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AIMLAPIPlugin.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		564552434500000000000014 /* vercel.svg */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = vercel.svg; sourceTree = "<group>"; };
 		4D4149000000000000000010 /* MicrosoftAIPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicrosoftAIPlugin.swift; sourceTree = "<group>"; };
 		4D4149000000000000000011 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = manifest.json; sourceTree = "<group>"; };
@@ -2107,6 +2115,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		41494D4C4150000000000032 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41494D4C4150000000000004 /* TypeWhisperPluginSDK in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		4D4554410000000000000032 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -2382,6 +2398,7 @@
 				CC00000000000000000034 /* CloudflareASRPlugin */,
 				4D4554410000000000000020 /* MetaPlugin */,
 				564552434500000000000020 /* VercelAIGatewayPlugin */,
+				41494D4C4150000000000020 /* AIMLAPIPlugin */,
 				4D4149000000000000000020 /* MicrosoftAIPlugin */,
 				CC00000000000000000035 /* FileMemoryPlugin */,
 				C10000000000000000000001 /* SystemTTSPlugin */,
@@ -3372,6 +3389,17 @@
 			path = TypeWhisperPluginSDK/Plugins/VercelAIGatewayPlugin;
 			sourceTree = "<group>";
 		};
+		41494D4C4150000000000020 /* AIMLAPIPlugin */ = {
+			isa = PBXGroup;
+			children = (
+				41494D4C4150000000000010 /* AIMLAPIPlugin.swift */,
+				41494D4C4150000000000011 /* manifest.json */,
+				41494D4C4150000000000012 /* Localizable.xcstrings */,
+			);
+			name = AIMLAPIPlugin;
+			path = TypeWhisperPluginSDK/Plugins/AIMLAPIPlugin;
+			sourceTree = "<group>";
+		};
 		4D4554410000000000000020 /* MetaPlugin */ = {
 			isa = PBXGroup;
 			children = (
@@ -3668,6 +3696,7 @@
 				BB00000000000000000227 /* CloudflareASRPlugin.bundle */,
 				4D4554410000000000000013 /* MetaPlugin.bundle */,
 				564552434500000000000013 /* VercelAIGatewayPlugin.bundle */,
+				41494D4C4150000000000013 /* AIMLAPIPlugin.bundle */,
 				4D4149000000000000000013 /* MicrosoftAIPlugin.bundle */,
 				BB00000000000000000231 /* FileMemoryPlugin.bundle */,
 				B10000000000000000000003 /* SystemTTSPlugin.bundle */,
@@ -4762,6 +4791,26 @@
 			productReference = 564552434500000000000013 /* VercelAIGatewayPlugin.bundle */;
 			productType = "com.apple.product-type.bundle";
 		};
+		41494D4C4150000000000030 /* AIMLAPIPlugin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 41494D4C4150000000000042 /* Build configuration list for PBXNativeTarget "AIMLAPIPlugin" */;
+			buildPhases = (
+				41494D4C4150000000000031 /* Sources */,
+				41494D4C4150000000000032 /* Frameworks */,
+				41494D4C4150000000000033 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AIMLAPIPlugin;
+			packageProductDependencies = (
+				41494D4C4150000000000034 /* TypeWhisperPluginSDK */,
+			);
+			productName = AIMLAPIPlugin;
+			productReference = 41494D4C4150000000000013 /* AIMLAPIPlugin.bundle */;
+			productType = "com.apple.product-type.bundle";
+		};
 		4D4554410000000000000030 /* MetaPlugin */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 4D4554410000000000000042 /* Build configuration list for PBXNativeTarget "MetaPlugin" */;
@@ -5310,6 +5359,7 @@
 				DD00000000000000000022 /* CloudflareASRPlugin */,
 				4D4554410000000000000030 /* MetaPlugin */,
 				564552434500000000000030 /* VercelAIGatewayPlugin */,
+				41494D4C4150000000000030 /* AIMLAPIPlugin */,
 				4D4149000000000000000030 /* MicrosoftAIPlugin */,
 				DD00000000000000000023 /* FileMemoryPlugin */,
 				D10000000000000000000001 /* SystemTTSPlugin */,
@@ -5724,6 +5774,15 @@
 				564552434500000000000002 /* manifest.json in Resources */,
 				564552434500000000000003 /* Localizable.xcstrings in Resources */,
 				564552434500000000000005 /* vercel.svg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		41494D4C4150000000000033 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41494D4C4150000000000002 /* manifest.json in Resources */,
+				41494D4C4150000000000003 /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -6794,6 +6853,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				564552434500000000000001 /* VercelAIGatewayPlugin.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		41494D4C4150000000000031 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41494D4C4150000000000001 /* AIMLAPIPlugin.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -9286,6 +9353,30 @@
 			};
 			name = Debug;
 		};
+		41494D4C4150000000000040 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "AI/ML API";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPrincipalClass = AIMLAPIPlugin;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.typewhisper.aimlapi";
+				PRODUCT_NAME = AIMLAPIPlugin;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
 		564552434500000000000041 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -9302,6 +9393,30 @@
 				MARKETING_VERSION = 1.0.3;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.typewhisper.vercel-ai-gateway";
 				PRODUCT_NAME = VercelAIGatewayPlugin;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		41494D4C4150000000000041 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "AI/ML API";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPrincipalClass = AIMLAPIPlugin;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.typewhisper.aimlapi";
+				PRODUCT_NAME = AIMLAPIPlugin;
 				SDKROOT = macosx;
 				SKIP_INSTALL = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
@@ -10829,6 +10944,15 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		41494D4C4150000000000042 /* Build configuration list for PBXNativeTarget "AIMLAPIPlugin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				41494D4C4150000000000040 /* Debug */,
+				41494D4C4150000000000041 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		4D4554410000000000000042 /* Build configuration list for PBXNativeTarget "MetaPlugin" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -11348,6 +11472,10 @@
 			productName = TypeWhisperPluginSDK;
 		};
 		564552434500000000000034 /* TypeWhisperPluginSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TypeWhisperPluginSDK;
+		};
+		41494D4C4150000000000034 /* TypeWhisperPluginSDK */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = TypeWhisperPluginSDK;
 		};

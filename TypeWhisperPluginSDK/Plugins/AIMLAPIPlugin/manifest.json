@@ -1,0 +1,22 @@
+{
+    "id": "com.typewhisper.aimlapi",
+    "name": "AI/ML API",
+    "version": "1.0.0",
+    "minHostVersion": "1.8.0",
+    "sdkCompatibilityVersion": "v1",
+    "minOSVersion": "14.0",
+    "author": "TypeWhisper",
+    "description": "Access hundreds of LLMs from OpenAI, Anthropic, Google, DeepSeek, Mistral and more through AI/ML API with a single API key. Requires API key.",
+    "descriptions": {
+        "de": "Zugriff auf Hunderte LLMs von OpenAI, Anthropic, Google, DeepSeek, Mistral und mehr über AI/ML API mit einem einzigen API-Schlüssel. Erfordert API-Key.",
+        "es": "Accede a cientos de LLM de OpenAI, Anthropic, Google, DeepSeek, Mistral y más a través de AI/ML API con una sola clave de API. Requiere una clave de API.",
+        "ja": "AI/ML API経由で、OpenAI、Anthropic、Google、DeepSeek、Mistralなどの数百のLLMに1つのAPIキーでアクセスできます。APIキーが必要です。",
+        "ru": "Сотни языковых моделей от OpenAI, Anthropic, Google, DeepSeek, Mistral и других разработчиков через AI/ML API. Достаточно одного ключа API. Требуется ключ API."
+    },
+    "category": "llm",
+    "iconSystemName": "square.stack.3d.up.fill",
+    "principalClass": "AIMLAPIPlugin",
+    "requiresAPIKey": true,
+    "locality": "cloud",
+    "homepageURL": "https://aimlapi.com"
+}

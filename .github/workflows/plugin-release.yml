@@ -137,6 +137,7 @@ jobs:
             cerebras) TARGET="CerebrasPlugin" ;;
             openrouter) TARGET="OpenRouterPlugin" ;;
             vercel-ai-gateway) TARGET="VercelAIGatewayPlugin" ;;
+            aimlapi) TARGET="AIMLAPIPlugin" ;;
             soniox) TARGET="SonioxPlugin" ;;
             sber-salutespeech) TARGET="SaluteSpeechPlugin" ;;
             reson8) TARGET="Reson8Plugin" ;;
